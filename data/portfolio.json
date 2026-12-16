@@ -1,7 +1,7 @@
 {
   "version": 1,
   "type": "portfolio",
-  "updated_at": "2026-12-14T17:25:05.007Z",
+  "updated_at": "2026-12-16T17:05:43.093Z",
   "source": "portfolio_combined",
   "hotel_id": "novotel_collegien",
   "payload": {
@@ -10,7 +10,7 @@
   "meta": {
     "import_label": "Portefeuille FOLS",
     "imported_by": "manual",
-    "row_count_estimate": 2145,
+    "row_count_estimate": 2140,
     "storage_policy": "raw_csv_not_persisted_comments_limited_to_reservation_control_window"
   }
 }
